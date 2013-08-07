@@ -1,5 +1,4 @@
 <body>
-
 <p></p><ul>
   <li><a href="#preface">Preface</a>
   <ul>
@@ -848,7 +847,9 @@ v-align|bottom| 元素包含的所有子元素 垂直居下
 <li>Css样式详解</li>
 </ul>
 
-<p><!-- &gt; 我愿意假设一下: 有一天,你会爱上这种界面布局的方式。 --></p>
+<p><!-- &gt; 我愿意假设一下: 有一天,你会爱上这种界面布局的方式。</p>
+
+<p><p style="text-align:right; color:#999;">- By QFish</p> --></p>
 
 <p><!-- links --></p>
 
