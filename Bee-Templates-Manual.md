@@ -1,4 +1,4 @@
-<body><!-- <b style="font-size:30px; width:100%; height: 30px;">Bee Templates Manual</b> -->
+<body>
 
 <p></p><ul>
   <li><a href="#preface">Preface</a>
