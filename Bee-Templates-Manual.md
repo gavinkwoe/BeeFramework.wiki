@@ -113,7 +113,7 @@
 
 <p>这里简单说下，CSS和HTML</p>
 
-<p>HTML是一种标签语言，是XML的一个子集，是一种简单数据表示方式。与XML不同的是，它的标签能被浏览器识别，然后浏览器针对不同的标签，赋予其不同的内置的样式，当然，不同的标签的固有属性和作用也不一样。有了这些基本的标签还不够，他们只能把数据展示出来，如果没有样式，你往往看到的就是黑色的字和白色的背景，这也是为什么有的网页偶尔会出现这样，因为CSS没有加载出来. 那CSS的作用就很明显了，规定一个元素的样式. 这些样式分很多种: 布局，背景，文字，边框等等，更多请参考 <a href="http://www.w3.org/TR/CSS/">CSS Reference</a>. </p>
+<p>HTML是一种标签语言，是XML的一个子集，是一种简单数据表示方式。与XML不同的是，它的标签能被浏览器识别，然后浏览器针对不同的标签，赋予其不同的内置的样式，当然，不同的标签的固有属性和作用也不一样。有了这些基本的标签还不够，他们只能把数据展示出来，如果没有样式，你往往看到的就是黑色的字和白色的背景，这也是为什么有的网页偶尔会出现这样，因为CSS没有加载出来. 那CSS的作用就很明显了，规定一个元素的样式. 这些样式分很多种: 布局，背景，文字，边框等等，更多请参考 <a href="http://www.w3.org/TR/CSS/" target="_blank">CSS Reference</a>. </p>
 
 <p>顺便说一下HTML和CSS的规范,其中有一个叫<code>语义化</code>，所谓的<code>语义化</code>，就是指每个标签的作用更贴近标签本身的所代表的含义。语义化之后会提到的就是<code>标签与样式分离</code>。这样做的目的很明显，<code>数据与展示分离</code>。所以不推荐，在一个标签内，显式的指定太多的样式，这样做的结果只有一个，不便于维护，而推荐各司其职，样式的部分还是留给CSS来做。</p>
 
@@ -133,10 +133,10 @@
 <h2 id="1-beeframework">1. 添加 BeeFramework</h2>
 
 <ol>
-<li><p><a href="http://bee-framework.com/download/BeeFramework_SDK_0.4.0.pkg.zip">Download SDK</a> (推荐)</p>
+<li><p><a href="http://bee-framework.com/download/BeeFramework_SDK_0.4.0.pkg.zip" target="_blank">Download SDK</a> (推荐)</p>
 
 <p>该包为BeeFramework的SDK安装包，其中包含了Xcode的Templates，请下载后解压并安装。</p></li>
-<li><p><a href="https://github.com/gavinkwoe/BeeFramework#lastest-version">From Git or Cocopods</a></p></li>
+<li><p><a href="https://github.com/gavinkwoe/BeeFramework#lastest-version" target="_blank">From Git or Cocopods</a></p></li>
 </ol>
 
 <h2 id="2-sdk">2. 基于SDK创建工程</h2>
@@ -273,7 +273,7 @@ style   | style_definition | 规定元素的行内样式（inline style）
 
 <h3 id="221-linear">2.2.1 linear</h3>
 
-<p>该标签是相对布局的核心元素，比HMTL的盒子模型简化了许多，CSS3的 <a href="http://www.w3.org/TR/css3-flexbox/">Flex-Box 草案</a>与此类似。理论上来讲，通过水平和垂直两种布局方式的组合可以满足绝大部分的布局需求，不满足的部分可以通过自定义view来处理。</p>
+<p>该标签是相对布局的核心元素，比HMTL的盒子模型简化了许多，CSS3的 <a href="http://www.w3.org/TR/css3-flexbox/"  target="_blank">Flex-Box 草案</a>与此类似。理论上来讲，通过水平和垂直两种布局方式的组合可以满足绝大部分的布局需求，不满足的部分可以通过自定义view来处理。</p>
 
 <p><b class="red">linear在解析时不会在oc里生成view，它的作用就是规定一组元素之间的相对位置关系。这也就意味着，如果只写了很多linear，没有包含view，你不会看到效果，因为在程序里并没有实际view生成，同样，给 linear 设定 <code>非布局样式(如background,border等)</code> 也是不起作用的，</b>
 <!--
@@ -387,7 +387,7 @@ switch  | <code>UISwitch</code>
 </tbody>
 </table>
 
-<p>以上标签的可以在 0.4版 <a href="https://github.com/gavinkwoe/BeeFramework">BeeFramework</a> </p>
+<p>以上标签的可以在 0.4版 <a href="https://github.com/gavinkwoe/BeeFramework" target="_blank">BeeFramework</a> </p>
 
 <p><code>/framework/application/mvc/view/template/parsers/Bee_UITemplateXML.m</code> 里找到默认的对应关系</p>
 
@@ -838,7 +838,7 @@ v-align|bottom| 元素包含的所有子元素 垂直居下
 
 <h2 id="demo-source">Demo Source</h2>
 
-<p>上面的例子中的XML源码可在 <a href="https://github.com/qfish/Bee-Templates-Manual">Example-source</a> 中找到</p>
+<p>上面的例子中的XML源码可在 <a href="https://github.com/qfish/Bee-Templates-Manual" target="_blank">Example-source</a> 中找到</p>
 
 <h2 id="todo">TODO</h2>
 
