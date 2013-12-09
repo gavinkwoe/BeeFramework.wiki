@@ -173,7 +173,7 @@
         <span class="tag">&lt;<span class="title">view</span> <span class="attribute">id</span>=<span class="value">"view"</span>/&gt;</span>
     <span class="tag">&lt;/<span class="title">linear</span>&gt;</span>
     <span class="tag">&lt;<span class="title">style</span> <span class="attribute">type</span>=<span class="value">"text/css"</span>&gt;</span><span class="css">
-        <span class="id">#wrapper</span> <span class="rules">{
+        <span class="class">#wrapper</span> <span class="rules">{
             <span class="rule"><span class="attribute">width</span>:<span class="value"> <span class="number">100</span>%;</span></span>
             <span class="rule"><span class="attribute">height</span>:<span class="value"> <span class="number">100</span>%;</span></span>
         <span class="rule">}</span></span>
