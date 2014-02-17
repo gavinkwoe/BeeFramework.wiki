@@ -133,7 +133,7 @@
 <h2 id="1-beeframework">1. 添加 BeeFramework</h2>
 
 <ol>
-<li><p><a href="http://bee-framework.com/download/BeeFramework_SDK_0.4.0.pkg.zip" target="_blank">Download SDK</a> (推荐)</p>
+<li><p><a href="http://0xbee.com/download/BeeFramework%20SDK%20for%200.4.0.pkg.zip" target="_blank">Download SDK</a> (推荐)</p>
 
 <p>该包为BeeFramework的SDK安装包，其中包含了Xcode的Templates，请下载后解压并安装。</p></li>
 <li><p><a href="https://github.com/gavinkwoe/BeeFramework#lastest-version" target="_blank">From Git or Cocopods</a></p></li>
