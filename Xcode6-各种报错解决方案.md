@@ -23,6 +23,7 @@ Error code| fixed
 ----------|------
 `element.hash`| `[element hash]`
 `return nil` | `return 0`
+`controller = [rtti sharedInstance];` | `controller = (BeeMessageController *)[rtti sharedInstance];`
 
 <hr/>
 
