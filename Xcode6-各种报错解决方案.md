@@ -5,6 +5,8 @@
 
 ## 已有项目错误处理
 
+首先保证 pch 里 有 `#import "Bee.h"`
+
 ### 更改编译选项
 
 在 `Target` 的 `Build Setting`里 搜索对应关键字，然后设置为对应的值。
