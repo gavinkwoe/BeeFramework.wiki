@@ -19,7 +19,7 @@ Error|Keyword|Value
 `Return type`| `GCC_WARN_ABOUT_RETURN_TYPE` | `NO`
 
 ### 更改代码
-Error code| fixed
+Error code| Fixed
 ----------|------
 `element.hash`| `[element hash]`
 `return nil` | `return 0`
