@@ -5,13 +5,21 @@
 
 ## 已有项目错误处理
 
-错误处理采取的方式是**更改编译选项**，即 `Target` 的 `Build Setting`，下面提到的解决办法，请在 `Build Setting` 搜索对应关键字，然后设置为对应的值。
+### 更改编译选项
+
+在 `Target` 的 `Build Setting`里 搜索对应关键字，然后设置为对应的值。
 
 Error|Keyword|Value
 -----|-------|-----
 `Confilcting types for echo` | `CLANG_ENABLE_MODULES`(Enable Modules) | `NO`
 `direct accesses isa` | `CLANG_WARN_DIRECT_OBJC_ISA_USAGE ` | `NO`
 `msgSend` | `ENABLE_STRICT_OBJC_MSGSEND`| `NO`
+`Return type`| `GCC_WARN_ABOUT_RETURN_TYPE` | `NO`
+
+### 更改代码
+Error code| fixed
+`element.hash`| `[element hash]`
+`return nil` | `return 0`
 
 <hr/>
 
