@@ -24,7 +24,7 @@ Error code| fixed
 `element.hash`| `[element hash]`
 `return nil` | `return 0`
 `controller = [rtti sharedInstance];` | `controller = (BeeMessageController *)[rtti sharedInstance];`
-
+`model = [[self class] sharedInstance];` | `model = (BeeModel *)[[self class] sharedInstance];`
 <hr/>
 
 如果有别的错误导致无法编译通过，请提Issues，尽量会在第一时间解决。
