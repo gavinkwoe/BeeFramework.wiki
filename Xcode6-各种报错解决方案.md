@@ -13,4 +13,6 @@ Error|Keyword|Value
 `direct accesses isa` | `CLANG_WARN_DIRECT_OBJC_ISA_USAGE ` | `NO`
 `msgSend` | `ENABLE_STRICT_OBJC_MSGSEND`| `NO`
 
-## 如果有别的错误导致无法编译通过，请提Issues，尽量会在第一时间解决。
+<hr/>
+
+如果有别的错误导致无法编译通过，请提Issues，尽量会在第一时间解决。
