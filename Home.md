@@ -1,5 +1,8 @@
 Welcome to the BeeFramework wiki!
 
+##FAQ
+* [Xcode6 各种报错解决方案](https://github.com/gavinkwoe/BeeFramework/wiki/Xcode6-%E5%90%84%E7%A7%8D%E6%8A%A5%E9%94%99%E8%A7%A3%E5%86%B3%E6%96%B9%E6%A1%88)
+
 ## Bee Templates Manual
 * [Bee Templates Manual](http://qfi.sh/2013/08/11/bee-template-manual/)
 
@@ -11,6 +14,3 @@ Welcome to the BeeFramework wiki!
 
 ## 相关教程
 * [初识BeeFramework](http://syxiaqj.github.io/2014/02/28/bee-learning-1/#0-tsina-1-24637-397232819ff9a47a7b7e80a40613cfe1)
-
-##FAQ
-* [Xcode6 各种报错解决方案](https://github.com/gavinkwoe/BeeFramework/wiki/Xcode6-%E5%90%84%E7%A7%8D%E6%8A%A5%E9%94%99%E8%A7%A3%E5%86%B3%E6%96%B9%E6%A1%88)
