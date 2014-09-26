@@ -18,6 +18,7 @@ Error|Keyword|Value
 
 ### 更改代码
 Error code| fixed
+----------|------
 `element.hash`| `[element hash]`
 `return nil` | `return 0`
 
