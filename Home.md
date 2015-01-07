@@ -5,6 +5,7 @@ Welcome to the BeeFramework wiki!
 
 ## 兼容64位
 * [兼容64位需要修改的文件](https://github.com/gavinkwoe/BeeFramework/commit/2ce78e5911f2ecec8fe40d85c6ab4a163a997563)
+* [兼容64位需要修改的文件(步骤)](https://github.com/gavinkwoe/BeeFramework/wiki/ECMobile-ARM64支持)
 
 ## Bee Templates Manual
 * [Bee Templates Manual](http://qfi.sh/2013/08/11/bee-template-manual/)
