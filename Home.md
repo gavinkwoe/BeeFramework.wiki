@@ -18,3 +18,7 @@ Welcome to the BeeFramework wiki!
 
 ## 相关教程
 * [初识BeeFramework](http://syxiaqj.github.io/2014/02/28/bee-learning-1/#0-tsina-1-24637-397232819ff9a47a7b7e80a40613cfe1)
+* [iOS快速开发框架Bee-Framework应用和解析（一) --- 为什么使用Bee framework](http://blog.csdn.net/u011173875/article/details/43525277)
+* [iOS快速开发框架Bee-Framework应用和解析（二) --- Bee framework架构概览](http://blog.csdn.net/u011173875/article/details/43700879)
+* [iOS快速开发框架Bee-Framework应用和解析（三) --- Message, Model, Signal](http://blog.csdn.net/u011173875/article/details/43734831)
+* [iOS快速开发框架Bee-Framework应用和解析 （四，完结）UI容器，UICell, UILayout(XML + CSS)](http://blog.csdn.net/u011173875/article/details/43818321)
