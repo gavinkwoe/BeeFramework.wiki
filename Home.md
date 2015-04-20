@@ -3,6 +3,9 @@ Welcome to the BeeFramework wiki!
 ##FAQ
 * [Xcode6 各种报错解决方案](https://github.com/gavinkwoe/BeeFramework/wiki/Xcode6-%E5%90%84%E7%A7%8D%E6%8A%A5%E9%94%99%E8%A7%A3%E5%86%B3%E6%96%B9%E6%A1%88)
 
+## Xcode 6.3 报错解决
+* 涉及到的文件及修改办法 参考这次 [\[69b6ab\]](https://github.com/gavinkwoe/BeeFramework/commit/69b6ab193f54dda511659af98099891d819de60c) 提交日志
+
 ## 兼容64位
 * [兼容64位需要修改的文件](https://github.com/gavinkwoe/BeeFramework/commit/2ce78e5911f2ecec8fe40d85c6ab4a163a997563)
 * [兼容64位需要修改的文件(步骤)](https://github.com/gavinkwoe/BeeFramework/wiki/ECMobile-ARM64支持)
